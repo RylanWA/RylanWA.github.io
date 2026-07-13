@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Project Request Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f5f5;
+      padding: 20px;
+    }
+    .card {
+      background: white;
+      padding: 20px;
+      max-width: 500px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    input, button {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+    button {
+      background: #333;
+      color: white;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<div class="card">
+  <h2>Request a Project</h2>
+  <p>Fill out the form below and I’ll build your project.</p>
+
+  <form action="https://formsubmit.co/rylanwa%40proton.me" method="POST">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <input type="text" name="desc" placeholder="Project Description" required>
+
+    <!-- Optional: redirect after submit -->
+    <input type="hidden" name="_next" value="https://rylantaylor.neocities.org/thanks.html">
+
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+</body>
+</html>
