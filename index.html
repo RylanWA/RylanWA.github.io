@@ -1,50 +1,76 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <meta charset="UTF-8">
-  <title>Project Request Form</title>
-  <style>
+<meta charset="UTF-8">
+<title>Project Request Form</title>
+
+<style>
     body {
-      font-family: Arial, sans-serif;
-      background: #100C08;
-      padding: 20px;
+        font-family: Arial, sans-serif;
+        background: #0a0a0a;
+        padding: 20px;
+        color: #eaeaea;
     }
+
     .card {
-      background: black;
-      padding: 20px;
-      max-width: 500px;
-      margin: auto;
-      border-radius: 10px;
-      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        background: #111;
+        padding: 25px;
+        max-width: 500px;
+        margin: auto;
+        border-radius: 12px;
+        box-shadow: 0 0 20px rgba(255,255,255,0.05);
+        border: 1px solid #222;
     }
+
+    h2 {
+        color: #fff;
+        margin-bottom: 10px;
+    }
+
+    p {
+        color: #bbb;
+        margin-bottom: 20px;
+    }
+
     input, button {
-      width: 100%;
-      padding: 10px;
-      margin: 10px 0;
-      border-radius: 5px;
-      border: 1px solid #ccc;
+        width: 100%;
+        padding: 12px;
+        margin: 12px 0;
+        border-radius: 6px;
+        border: 1px solid #333;
+        background: #1a1a1a;
+        color: #eaeaea;
+        font-size: 15px;
     }
+
+    input::placeholder {
+        color: #777;
+    }
+
     button {
-      background: #333;
-      color: white;
-      cursor: pointer;
+        background: #333;
+        color: #fff;
+        border: 1px solid #444;
+        transition: 0.2s;
     }
-  </style>
+
+    button:hover {
+        background: #555;
+    }
+</style>
 </head>
+
 <body>
-
 <div class="card">
-  <h2>Request a Project</h2>
-  <p>Fill out the form below and I’ll build your project.</p>
+    <h2>Request a Project</h2>
+    <p>Fill out the form below and I’ll build your project.</p>
 
-  <form action="https://formsubmit.co/rylanwa%40proton.me" method="POST">
-    <input type="text" name="name" placeholder="Your Name" required>
-    <input type="email" name="email" placeholder="Your Email" required>
-    <input type="text" name="desc" placeholder="Project Description" required>
-
-    <button type="submit">Send</button>
-  </form>
+    <form action="https://formsubmit.co/rylanwa%40proton.me" method="POST">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="desc" placeholder="Project Description" required>
+        <button type="submit">Send</button>
+    </form>
 </div>
-
 </body>
 </html>
